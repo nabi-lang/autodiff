@@ -16,7 +16,7 @@ on every target, wasm included.
 nabi add autodiff
 ```
 
-Needs Nabi 0.1 or later. Depends on `linalg`.
+Needs Nabi 0.2 or later. Depends on `linalg`.
 
 ## Usage
 
